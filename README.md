@@ -1,6 +1,5 @@
-## Hi there 👋
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=220&section=header&text=Advait%20Borkar&fontSize=55&fontColor=ffffff&desc=From%20circuits%20to%20code.&descAlignY=55&descSize=18" width="100%" alt="Advait Borkar" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=250&section=header&text=Advait%20Borkar&fontSize=50&fontColor=ffffff&fontAlignY=32&desc=From%20circuits%20to%20code.&descAlignY=54&descSize=18" width="100%" alt="Advait Borkar" />
 </p>
 
 <p align="center">
@@ -56,4 +55,3 @@ learning:
 <p align="center"><i>"From circuits to code."</i></p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=120&section=footer" width="100%" alt="" />
--->
